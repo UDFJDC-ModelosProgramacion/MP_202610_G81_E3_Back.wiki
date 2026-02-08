@@ -11,5 +11,5 @@
 
 ## Semana 1
 ### Entregas
-- [Diagrama UML Individual](Diagrama-UML-Individual)
-- [Diagrama UML Parejas](Diagrama-UML-Parejas)
+- [Diagrama-UML-Individual](Diagrama-UML-Individual)
+- [Diagrama-UML-Parejas](Diagrama-UML-Parejas)
