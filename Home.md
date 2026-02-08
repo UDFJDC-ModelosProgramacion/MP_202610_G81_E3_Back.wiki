@@ -7,7 +7,8 @@
 |Julian David Campos Alvarado|20242020276|jdcamposa@udistrital.edu.co|
 |Angie Xiomara Fuentes Montañez|20242020265|axfuentesm@udistrital.edu.co|
 
-
+## Modelo Conceptual Consolidado
+- [Ciclo 1-Entregable: UML consolidado, glosario y preguntas](UMLconsolidado)
 
 ## Lanzamiento del ciclo 1
 - [Lanzamiento del Proyecto](Lanzamiento)
