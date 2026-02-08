@@ -12,6 +12,6 @@
 ## Contenido
 - [Lanzamiento del Proyecto](Lanzamiento)
 
-### Entregas
+### Modelo conceptual individual-Parejas
 - [Diagrama-UML-Individual](Diagrama-UML-Individual)
 - [Diagrama-UML-Parejas](Diagrama-UML-Parejas)
