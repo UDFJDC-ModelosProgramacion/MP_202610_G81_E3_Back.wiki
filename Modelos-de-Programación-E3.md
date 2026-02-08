@@ -9,7 +9,6 @@
 
 
 
-## Semana 1
-### Entregas
+## Entregas
 Diagrama UML Parejas
 Diagrama UML Individual
