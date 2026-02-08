@@ -1,2 +1,4 @@
 ### Angie Xiomara Fuentes Montañez
-<img width="2000" height="900" alt="Diagrama UML Parejas Angie Xiomara Fuentes Montañez Stefany Daniela Morales Marquez" src="https://github.com/user-attachments/assets/d42fa934-1cd8-4014-b032-59f2a6470f34" />
+<img width="939" height="594" alt="Diagrama UML individual Angie Xiomara Fuentes Montañez 20242020265" src="https://github.com/user-attachments/assets/11640619-52f8-46bf-bee3-0bbfd92857be" />
+### David Mauricio Pardo Jiménez / Julian David Campos Alvarado
+![Diagrama UML Parejas](https://github.com/user-attachments/assets/cca1084a-2269-41f6-bae7-b1a745c296fd)
