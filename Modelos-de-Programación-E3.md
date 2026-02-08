@@ -1,5 +1,5 @@
 # Wiki - Modelos de Programación E3
-##Integrantes
+## Integrantes
 |Nombre|Codigo |Correo   |
 | ------------ | ------------ | ------------ |
 |Rene Santiago Rodriguez Duarte|20232020223|rsrodriguezd@udistrital.edu.co|
