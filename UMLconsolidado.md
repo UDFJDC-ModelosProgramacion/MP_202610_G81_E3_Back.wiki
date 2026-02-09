@@ -31,7 +31,7 @@ Para el proyecto se consideraron las siguientes clases, que permiten organizar l
 
  - **Mensaje:** Representa el contenido y datos de envío de un mensaje.
 
- - **Calendario:** Relaciona los eventos del refugio para tener un control de las nuevas actividades que se realizan en el refugio.
+ - **Calendario:** Relaciona los eventos del refugio para tener un control de las nuevas actividades que se realizan en el refugio.Cada refugio posee su propio calendario de eventos.
 
  - **SeguimientoAdopcion:** Permite que los veterinarios tengan un seguimiento a las mascotas asignadas.
 
@@ -44,6 +44,7 @@ Permiten dar opciones específicas en los datos, entre las que se consideraron p
 - TipoEventoMedico: Accidente, Cirugía, Enfermedad.
 - TipoVivienda: Apartamento, Casa.
 - EstadoMascota: Disponible, Adoptado, EnPrueba, Devuelto.
+- TipoEventoRefugio: Feria, Campaña, Taller.
 
 ## 3. Gestores: 
 
