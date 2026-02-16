@@ -1,4 +1,41 @@
-# Diagrama Grupal UML
+# Diagrama UML - Strategy
+
+![Diagrama Strategy UML](https://github.com/user-attachments/assets/7044d3b8-52e9-43dc-aacd-f98f420f0a98)
+
+# Justificación de las mejoras
+
+Se implentó el patrón strategy en dos secciones del diagrama para la mejora de aspectos importantes.
+### Adoptar
+
+Para este segmento se creó una interfaz, para realizar múltiples procesos para los cambios en la adopción, con el fin de seguir los diferentes procesos de adopción.
+
+En este caso se separaron en dos.
+
+`Adopción definitiva` : cuando se realiza una adopción definitiva para iniciar la formalización de la adopción.
+
+`Tiempo de Prueba` : cuando la persona está realizando un tiempo de prueba para la adopción.
+
+### Eventos médicos
+
+En este caso se realizó una separación para diferenciar los procesos que se deben realizar para cada proceso médico, puesto que estos no son los mismos en cada uno de los eventos de las mascotas.
+
+En este se establecieron **3** principales eventos, cada uno con tratamientos diferentes compartiendo la interfaz de tratamiento de evento médico.
+
+- `Accidente`
+- `Cirugía`
+- `Enfermedad`
+
+# Importancia del patrón Strategy
+
+Gracias a este patrón se pudieron hacer mejoras significativas para el sistema, además de que con el uso de este patrón podemos cambiar los comportamientos establecidos en el momento de ejecución.
+
+# Posibles mejoras
+
+En este caso se aplicó el patrón que implementa interfaces que permiten cambiar comportamientos, lo cual resulta útil para el desarrollo del proyecto.
+Adicionalmente se deja en claro que el diagrama puede seguir mejorando para que el código sea lo mas óptimo posible, facilitando así su comprensión y usando herramientas que son útiles como los modelos de programación.
+
+
+# Diagrama Grupal UML 
 
 ![Diagrama UML Final](https://github.com/user-attachments/assets/2ada59e3-b24d-4106-a08d-d630a6bd3545)
 
