@@ -7,6 +7,9 @@
 |Julian David Campos Alvarado|20242020276|jdcamposa@udistrital.edu.co|
 |Angie Xiomara Fuentes Montañez|20242020265|axfuentesm@udistrital.edu.co|
 
+## Asignación de entidades
+- [Integrantes y asignaciones de entidades](Asignación-de-Entidades)
+
 ## Modelo Conceptual Consolidado
 - [Ciclo 1-Entregable: UML consolidado, glosario y preguntas](UMLconsolidado)
 
