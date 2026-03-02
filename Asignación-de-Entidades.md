@@ -11,10 +11,6 @@
 |Angie Xiomara Fuentes Montañez|Shelter|
 |Angie Xiomara Fuentes Montañez|Message|
 |Angie Xiomara Fuentes Montañez|ShelterEvent|
-|Rene Santiago Rodriguez Duarte|20232020223|
-|Rene Santiago Rodriguez Duarte|20232020223|
-
-
-|Rene Santiago Rodriguez Duarte|20232020223|
-|David Mauricio Pardo Jiménez|20241020181|
-|Angie Xiomara Fuentes Montañez|20242020265|
+|Rene Santiago Rodriguez Duarte|Adoption|
+|Rene Santiago Rodriguez Duarte|Client|
+|Rene Santiago Rodriguez Duarte|Notification|
