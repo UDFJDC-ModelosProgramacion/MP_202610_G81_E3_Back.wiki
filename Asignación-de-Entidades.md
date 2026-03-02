@@ -1,6 +1,6 @@
 # Asignaciones de entidades
 
-|Nombre|Asignacion |
+|Nombre|Entidad Asignada |
 | ------------ | ------------ |
 |David Mauricio Pardo Jiménez|Pets|
 |David Mauricio Pardo Jiménez|RegisterVaccination|
