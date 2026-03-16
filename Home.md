@@ -7,6 +7,9 @@
 |Julian David Campos Alvarado|20242020276|jdcamposa@udistrital.edu.co|
 |Angie Xiomara Fuentes Montañez|20242020265|axfuentesm@udistrital.edu.co|
 
+## Reglas de negocio
+- [Lista de reglas de negocio](Lista-Reglas-De-Negocio)
+
 ## Asignación de entidades
 - [Integrantes y asignaciones de entidades](Asignación-de-Entidades)
 
