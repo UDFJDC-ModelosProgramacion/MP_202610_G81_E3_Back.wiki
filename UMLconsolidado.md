@@ -1,3 +1,11 @@
+
+# Diagrama UML - Strategy
+
+## Versión actualizada
+
+![diagrama actual](https://github.com/user-attachments/assets/e7e0666f-9f70-49ab-8d86-130d8fa9c10a)
+
+
 # Diagrama UML - Strategy
 
 ![Diagrama Strategy UML](https://github.com/user-attachments/assets/7044d3b8-52e9-43dc-aacd-f98f420f0a98)
