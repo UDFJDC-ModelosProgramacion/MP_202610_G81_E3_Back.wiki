@@ -1,5 +1,5 @@
 Inicio
-- [inicio](Página Principal)
+- [Inicio](Home)
 
 Ciclo 1
 - [Lanzamiento del Proyecto](Lanzamiento)
