@@ -8,6 +8,6 @@
 |Angie Xiomara Fuentes Montañez|20242020265|axfuentesm@udistrital.edu.co|
 
 # Ciclo 1
-- [Entregables Ciclo 1](Ciclo #1 Backend)
+- [Entregables Ciclo 1](Ciclo 1 Backend)
 
 # Ciclo 2
