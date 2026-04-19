@@ -1,5 +1,6 @@
 Inicio
-- [Home] (inicio)
+- [inicio](Página Principal)
+
 Ciclo 1
 - [Lanzamiento del Proyecto](Lanzamiento)
 - [Integrantes y asignaciones de entidades](Asignación-de-Entidades)
