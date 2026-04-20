@@ -1,0 +1,16 @@
+| ID | Nombre | Resumen | Detalla | Revisa |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU01** | Ver refugio específico | Como usuario quiero ver la información específica de un refugio para saber en donde se ubica y cómo contactar al refugio. | Angie Xiomara Fuentes Montañez | Rene Santiago Rodriguez Duarte |
+| **HU02** | Añadir mascotas al refugio | Como administrador quiero agregar mascotas a un refugio específico para que pueda ser adoptada | Angie Xiomara Fuentes Montañez | Rene Santiago Rodriguez Duarte |
+| **HU03** | Editar los datos del refugio | Como administrador quiero editar los datos del refugio para actualizar la información. | Angie Xiomara Fuentes Montañez | Rene Santiago Rodriguez Duarte |
+| **HU04** | Buscar mascotas con filtros avanzados | Como cliente quiero buscar mascotas usando filtros de especie, edad, tamaño, compatibilidad y nivel de actividad para encontrar la que mejor se adapte a mi estilo de vida | David Mauricio Pardo Jiménez | Julian David Campos Alvarado |
+| **HU05** | Enviar mensajes al refugio | Como cliente quiero enviar mensajes directamente al refugio desde la plataforma para resolver dudas y coordinar visitas | David Mauricio Pardo Jiménez | Julian David Campos Alvarado |
+| **HU06** | Actualizar información de la mascota | Como adoptante quiero actualizar la dirección y fotos de mi mascota después de la adopción para que el refugio pueda hacer seguimiento a su bienestar | David Mauricio Pardo Jiménez | Julian David Campos Alvarado |
+| **HU07** | Dashboard gestión del refugio | Como administrador quiero ver un resumen de adopciones y mascotas para gestionar eficientemente el refugio. | Julian David Campos Alvarado | David Mauricio Pardo Jiménez |
+| **HU08** | Registro de eventos médicos | Como administrador quiero registrar vacunas y consultas para que el adoptante conozca el estado de salud de la mascota. | Julian David Campos Alvarado | David Mauricio Pardo Jiménez |
+| **HU09** | Gestión de perfil de usuario | Como usuario quiero actualizar mis datos de contacto para que el refugio pueda comunicarse conmigo fácilmente. | Julian David Campos Alvarado | David Mauricio Pardo Jiménez |
+| **HU10** | Iniciar proceso de adopción | Como cliente quiero iniciar el proceso de adopción de una mascota para poder adoptarla. | Rene Santiago Rodriguez Duarte | Angie Xiomara Fuentes Montañez |
+| **HU11** | Gestionar estado de adopción | Como administrador quiero gestionar el estado de una adopción para controlar su progreso. | Rene Santiago Rodriguez Duarte | Angie Xiomara Fuentes Montañez |
+| **HU12** | Registrar devolución de mascota | Como administrador quiero registrar la devolución de una mascota para mantener actualizado su estado. | Rene Santiago Rodriguez Duarte | Angie Xiomara Fuentes Montañez |
+| **HU13** | Consultar historial de adopciones | Como usuario quiero consultar el historial de adopciones para conocer las adopciones realizadas. | Rene Santiago Rodriguez Duarte | Angie Xiomara Fuentes Montañez |
+| **HU14** | Registrar seguimiento de adopción | Como administrador quiero registrar seguimientos de adopción para monitorear el estado de la mascota. | Rene Santiago Rodriguez Duarte | Angie Xiomara Fuentes Montañez |
